@@ -1,0 +1,23 @@
+"use client";
+
+import { motion } from "framer-motion";
+import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import CTASection from "@/components/sections/CTASection";
+
+export default function TestimonialsPage() {
+  return (
+    <>
+      <section className="py-16 bg-wikka-green">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
+            <span className="text-wikka-gold text-sm tracking-[0.3em] uppercase mb-3 block">Testimonials</span>
+            <h1 className="font-[var(--font-cormorant)] text-4xl md:text-5xl text-white font-light mb-4">What Our Clients Say</h1>
+            <p className="text-white/70 font-light max-w-2xl mx-auto">Real experiences from India&apos;s leading brands who trust Wikka.</p>
+          </motion.div>
+        </div>
+      </section>
+      <TestimonialsSection />
+      <CTASection />
+    </>
+  );
+}
